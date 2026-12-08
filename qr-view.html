@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سَهرة | بطاقة التمثيل السرية</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0B1120; color: #F8FAFC; display: flex; align-items: center; justify-content: center; min-height: 100vh; text-align: center; padding: 20px; }
+    .card { background: #162033; border: 2px solid #FACC15; border-radius: 18px; padding: 32px 20px; max-width: 420px; width: 100%; box-shadow: 0 12px 35px rgba(0,0,0,0.6); }
+    .brand { color: #FACC15; font-weight: 900; font-size: 1.4rem; margin-bottom: 8px; }
+    .timer { font-size: 3.5rem; font-weight: 900; color: #F97316; margin: 16px 0; font-variant-numeric: tabular-nums; }
+    .secret-word { font-size: 2rem; font-weight: 800; color: #FACC15; background: #0B1120; padding: 22px; border-radius: 14px; margin: 20px 0; border: 1px solid #334155; }
+    .hint { color: #94A3B8; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">سَهرة — ولا كلمة</div>
+    <div class="hint">ممنوع الكلام أو الإشارة للحروف!</div>
+    <div id="timer" class="timer">02:00</div>
+    <div id="secret-text" class="secret-word">جاري تحميل البطاقة...</div>
+    <div id="category-hint" class="hint"></div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const encoded = params.get("d");
+    if (encoded) {
+      try {
+        const decoded = JSON.parse(decodeURIComponent(escape(atob(encoded))));
+        document.getElementById("secret-text").textContent = decoded.word;
+        document.getElementById("category-hint").textContent = "الفئة: " + decoded.cat;
+      } catch (e) {
+        document.getElementById("secret-text").textContent = "رابط البطاقة غير صالح";
+      }
+    }
+
+    let seconds = 120;
+    const timerEl = document.getElementById("timer");
+    const interval = setInterval(() => {
+      seconds--;
+      const m = String(Math.floor(seconds / 60)).padStart(2, "0");
+      const s = String(seconds % 60).padStart(2, "0");
+      timerEl.textContent = `${m}:${s}`;
+      if (seconds <= 15) timerEl.style.color = "#EF4444";
+      if (seconds <= 0) {
+        clearInterval(interval);
+        timerEl.textContent = "انتهى الوقت!";
+      }
+    }, 1000);
+  </script>
+</body>
+</html>

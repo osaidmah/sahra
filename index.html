@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سَهرة | لعبة التحدي والمعرفة</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="brand" onclick="goHome()">سَهرة</div>
+    <div class="user-controls">
+      <a href="https://wa.me/962786122252" target="_blank" class="btn btn-outline btn-sm" style="text-decoration:none;">الدعم الفني</a>
+      <span id="user-email-label" class="muted-label hidden"></span>
+      <span id="credits-badge" class="badge hidden">الرصيد: <strong id="credits-count">0</strong> ألعاب</span>
+      <button id="btn-owner-panel" class="btn btn-primary hidden" onclick="openOwnerModal()">لوحة المالك +</button>
+      <button id="btn-store" class="btn btn-gold hidden" onclick="openStoreModal()">شحن رصيد +</button>
+      <button id="btn-login" class="btn btn-primary" onclick="openAuthModal()">تسجيل الدخول</button>
+      <button id="btn-logout" class="btn btn-outline hidden" onclick="logoutUser()">خروج</button>
+    </div>
+  </header>
+
+  <section id="screen-welcome" class="screen active">
+    <div class="hero-box">
+      <h1 class="logo-huge">سَهرة</h1>
+      <p class="subtitle">أكبر تحدي ثقافي وترفيهي للجمعات — 34,000 سؤال وتحدي</p>
+      <div class="promo-pill">سجّل حسابك الآن واحصل على <strong>لعبتين مجاناً</strong> فوراً!</div>
+      <div>
+        <button class="btn btn-cta" onclick="handleStartClick()">ابدأ اللعبة</button>
+      </div>
+      <div style="margin-top:18px;font-size:0.9rem;color:#94a3b8;">
+        تواصل للدعم الفني (واتساب):
+        <a href="https://wa.me/962786122252" target="_blank" style="color:#38bdf8;font-weight:bold;text-decoration:none;direction:ltr;display:inline-block;">0786122252</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="screen-setup" class="screen">
+    <div class="setup-header">
+      <h2>إعداد الجولة الجديدة</h2>
+      <div class="setup-inputs">
+        <input type="text" id="input-game-name" placeholder="اسم اللعبة / الجلسة (مثلاً: سهرة الشباب)" />
+        <input type="text" id="input-team1" placeholder="اسم الفريق الأول" class="border-t1" />
+        <input type="text" id="input-team2" placeholder="اسم الفريق الثاني" class="border-t2" />
+      </div>
+
+      <div class="selection-status">
+        <div class="selection-actions">
+          <span>المختار: <strong id="selected-count">0</strong> / 6 فئات (مطلوب 6 فئات بالضبط)</span>
+          <button class="btn btn-outline btn-sm" onclick="pickRandomSix()">اختيار 6 عشوائية</button>
+          <button class="btn btn-outline btn-sm" onclick="clearSelection()">مسح الاختيار</button>
+        </div>
+        <button id="btn-launch-game" class="btn btn-cta" disabled onclick="launchGame()">انطلق للجولة (يخصم 1 رصيد)</button>
+      </div>
+
+      <input type="text" id="search-categories" class="search-bar" placeholder="ابحث عن أي فئة (مثلاً: الأردن، ريال مدريد، أرطغرل، ون بيس، ولا كلمة)..." oninput="filterCategories()" />
+      <div id="quick-jump-bar" class="jump-bar"></div>
+    </div>
+
+    <div id="open-sections-container" class="sections-container"></div>
+  </section>
+
+  <section id="screen-board" class="screen">
+    <div class="scoreboard">
+      <div class="team-panel t1-panel">
+        <h3 id="t1-display-name">الفريق الأول</h3>
+        <div class="score-row">
+          <button class="btn-adj" title="إنقاص 100 نقطة" onclick="adjustScore(1, -100)">-100</button>
+          <span id="t1-score" class="score-num">0</span>
+          <button class="btn-adj" title="زيادة 100 نقطة" onclick="adjustScore(1, 100)">+100</button>
+        </div>
+        <div class="lifelines" id="t1-lifelines">
+          <button class="lifeline-btn" onclick="useLifeline(1, 'double', this)">دبل 2x</button>
+          <button class="lifeline-btn" onclick="useLifeline(1, 'reroll', this)">تغيير سؤال</button>
+          <button class="lifeline-btn" onclick="useLifeline(1, 'call', this)">اتصال بصديق</button>
+        </div>
+      </div>
+
+      <div class="center-info">
+        <div id="session-display-name" class="session-title">سَهرة</div>
+        <div id="active-double-badge" class="status-alert hidden">تفعيل دبل النقاط (2x) للسؤال القادم!</div>
+        <div id="active-reroll-badge" class="status-alert reroll-alert hidden">اختر بطاقة سؤال لاستبدالها فوراً!</div>
+        <button class="btn btn-outline btn-sm" onclick="endGameEarly()">إنهاء الجولة</button>
+      </div>
+
+      <div class="team-panel t2-panel">
+        <h3 id="t2-display-name">الفريق الثاني</h3>
+        <div class="score-row">
+          <button class="btn-adj" title="إنقاص 100 نقطة" onclick="adjustScore(2, -100)">-100</button>
+          <span id="t2-score" class="score-num">0</span>
+          <button class="btn-adj" title="زيادة 100 نقطة" onclick="adjustScore(2, 100)">+100</button>
+        </div>
+        <div class="lifelines" id="t2-lifelines">
+          <button class="lifeline-btn" onclick="useLifeline(2, 'double', this)">دبل 2x</button>
+          <button class="lifeline-btn" onclick="useLifeline(2, 'reroll', this)">تغيير سؤال</button>
+          <button class="lifeline-btn" onclick="useLifeline(2, 'call', this)">اتصال بصديق</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="board-grid" class="board-grid"></div>
+  </section>
+
+  <div id="question-modal" class="modal hidden">
+    <div class="modal-content question-box">
+      <div class="q-header">
+        <span id="q-cat-label" class="badge">الفئة</span>
+        <span id="q-points-label" class="badge badge-gold">200 نقطة</span>
+      </div>
+
+      <div id="q-body" class="q-body"></div>
+      <div id="qr-wrapper" class="hidden">
+        <div id="qr-container" class="qr-box"></div>
+        <div><a id="qr-preview-link" href="#" target="_blank" class="preview-link">فتح بطاقة الموبايل للمعاينة (عداد دقيقتين)</a></div>
+      </div>
+
+      <div id="q-answer-box" class="answer-box hidden">
+        <h4>الإجابة الصحيحة:</h4>
+        <p id="q-answer-text" class="answer-main"></p>
+        <p id="q-explanation-text" class="explanation-text"></p>
+      </div>
+
+      <div class="q-actions">
+        <button id="btn-reveal-answer" class="btn btn-gold" onclick="revealAnswer()">إظهار الإجابة</button>
+        <div id="award-buttons" class="award-row hidden">
+          <button class="btn btn-t1" onclick="awardPoints(1)">نقاط لـ <span id="award-t1-name">الفريق 1</span></button>
+          <button class="btn btn-t2" onclick="awardPoints(2)">نقاط لـ <span id="award-t2-name">الفريق 2</span></button>
+          <button class="btn btn-outline" onclick="awardPoints(0)">لا أحد أجاب</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="auth-modal" class="modal hidden">
+    <div class="modal-content auth-box" style="max-width:440px;">
+      <div style="display:flex;gap:8px;margin-bottom:14px;">
+        <button id="tab-login-btn" class="btn btn-primary" style="flex:1;" onclick="switchAuthTab('login')">تسجيل الدخول</button>
+        <button id="tab-register-btn" class="btn btn-outline" style="flex:1;" onclick="switchAuthTab('register')">حساب جديد (+2 مجاناً)</button>
+      </div>
+
+      <p id="auth-error-msg" style="color:#f87171;font-size:0.9rem;margin-bottom:10px;display:none;"></p>
+
+      <div id="form-login-box">
+        <input type="text" id="login-identifier" placeholder="البريد الإلكتروني أو اسم المستخدم" style="width:100%;margin-bottom:10px;" />
+        <input type="password" id="login-password" placeholder="كلمة السر" style="width:100%;margin-bottom:12px;" />
+        <div class="modal-btns">
+          <button id="btn-submit-login" class="btn btn-cta" onclick="loginUser()">دخول</button>
+          <button class="btn btn-outline" onclick="closeModals()">إغلاق</button>
+        </div>
+      </div>
+
+      <div id="form-register-box" class="hidden">
+        <input type="text" id="reg-username" placeholder="اسم المستخدم (Username بالإنجليزي أو العربي)" style="width:100%;margin-bottom:10px;" />
+        <input type="email" id="reg-email" placeholder="البريد الإلكتروني" style="width:100%;margin-bottom:10px;" />
+        <div style="display:flex;gap:8px;margin-bottom:10px;direction:ltr;">
+          <select id="reg-country-code" style="padding:10px;border-radius:8px;background:#1e293b;color:#fff;border:1px solid #334155;">
+            <option value="+962">🇯🇴 +962 (الأردن)</option>
+            <option value="+966">🇸🇦 +966 (السعودية)</option>
+            <option value="+971">🇦🇪 +971 (الإمارات)</option>
+            <option value="+965">🇰🇼 +965 (الكويت)</option>
+            <option value="+974">🇶🇦 +974 (قطر)</option>
+            <option value="+973">🇧🇭 +973 (البحرين)</option>
+            <option value="+968">🇴🇲 +968 (عُمان)</option>
+            <option value="+970">🇵🇸 +970 (فلسطين)</option>
+            <option value="+20">🇪🇬 +20 (مصر)</option>
+            <option value="+964">🇮🇶 +964 (العراق)</option>
+            <option value="+961">🇱🇧 +961 (لبنان)</option>
+            <option value="+963">🇸🇾 +963 (سوريا)</option>
+          </select>
+          <input type="tel" id="reg-phone" placeholder="رقم الهاتف (بدون صفر البداية)" style="flex:1;" />
+        </div>
+        <input type="password" id="reg-password" placeholder="كلمة السر (6 أحرف أو أكثر)" style="width:100%;margin-bottom:12px;" />
+        <div class="modal-btns">
+          <button id="btn-submit-register" class="btn btn-cta" onclick="registerUser()">إنشاء الحساب (+2 ألعاب مجانية)</button>
+          <button class="btn btn-outline" onclick="closeModals()">إغلاق</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة المتجر والدفع -->
+  <div id="store-modal" class="modal hidden">
+    <div class="modal-content store-box">
+      <h3>شحن رصيد الألعاب (دينار أردني)</h3>
+      <p>اختر الباقة المناسبة لجمعتك:</p>
+      <div class="packages-grid">
+        <div class="pkg-card" onclick="selectPackage(1, 1)">
+          <h4>لعبة واحدة</h4>
+          <div class="pkg-price">1.00 دينار</div>
+        </div>
+        <div class="pkg-card popular" onclick="selectPackage(5, 4.5)">
+          <span class="tag">الأكثر طلباً</span>
+          <h4>5 ألعاب</h4>
+          <div class="pkg-price">4.50 دينار</div>
+        </div>
+        <div class="pkg-card" onclick="selectPackage(10, 9)">
+          <h4>10 ألعاب</h4>
+          <div class="pkg-price">9.00 دينار</div>
+        </div>
+        <div class="pkg-card" onclick="selectPackage(20, 17)">
+          <h4>20 لعبة</h4>
+          <div class="pkg-price">17.00 دينار</div>
+        </div>
+      </div>
+
+      <!-- تفاصيل الدفع عبر محفظة زين كاش (CliQ) -->
+      <div id="payment-details-box" class="hidden" style="background:#0f172a;border:1px solid #334155;border-radius:12px;padding:14px;margin:14px 0;text-align:right;">
+        <h4 id="selected-pkg-title" style="color:#FACC15;margin-bottom:8px;">تفاصيل الدفع للباقة المختارة</h4>
+        <p style="font-size:0.9rem;margin-bottom:10px;color:#cbd5e1;">
+          حوّل قيمة الباقة عبر <strong>CliQ (محفظة زين كاش)</strong> باستخدام الاسم المستعار التالي، ثم أرسل صورة الحوالة للدعم الفني وسيُضاف الرصيد لحسابك تلقائياً دون الحاجة لتحديث الصفحة:
+        </p>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;background:#1e293b;padding:10px 12px;border-radius:8px;margin-bottom:10px;">
+          <span>محفظة زين كاش — الاسم المستعار (CliQ): <strong id="pay-cliq-display" style="color:#38bdf8;font-size:1.05rem;">sahoxx</strong></span>
+          <button class="btn btn-outline btn-sm" onclick="copyPaymentInfo()">نسخ</button>
+        </div>
+
+        <div style="font-size:0.85rem;color:#94a3b8;margin-bottom:12px;">
+          ملاحظة التحويل: اكتب اسم المستخدم الخاص بك (<strong id="pay-user-note" style="color:#fff;"></strong>)
+        </div>
+
+        <a id="btn-whatsapp-confirm" href="#" target="_blank" class="btn btn-cta" style="display:block;text-align:center;text-decoration:none;width:100%;">
+          تواصل مع الدعم الفني لإرسال الإيصال (0786122252)
+        </a>
+      </div>
+
+      <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-outline" onclick="closeModals()">إغلاق</button>
+        <a href="https://wa.me/962786122252" target="_blank" style="color:#38bdf8;font-size:0.88rem;text-decoration:none;">
+          تواصل للدعم الفني: 0786122252
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- لوحة شحن الرصيد السريعة الخاصة بالمالك فقط -->
+  <div id="owner-modal" class="modal hidden">
+    <div class="modal-content auth-box" style="max-width:420px;">
+      <h3 style="color:#FACC15;margin-bottom:8px;">لوحة المالك: شحن رصيد لاعب</h3>
+      <p style="font-size:0.9rem;margin-bottom:12px;">أدخل اسم المستخدم (Username) للاعب وسيُفتح الرصيد عنده فوراً:</p>
+      <input type="text" id="owner-target-username" placeholder="اسم المستخدم (مثلاً: ahmad99)" style="width:100%;margin-bottom:10px;" />
+      <select id="owner-credits-amount" style="width:100%;padding:10px;border-radius:8px;background:#1e293b;color:#fff;border:1px solid #334155;margin-bottom:12px;">
+        <option value="1">+1 لعبة (1.00 دينار)</option>
+        <option value="5" selected>+5 ألعاب (4.50 دينار)</option>
+        <option value="10">+10 ألعاب (9.00 دينار)</option>
+        <option value="20">+20 لعبة (17.00 دينار)</option>
+      </select>
+      <div class="modal-btns">
+        <button id="btn-owner-submit" class="btn btn-cta" onclick="adminAddCredits()">شحن الرصيد الآن</button>
+        <button class="btn btn-outline" onclick="closeModals()">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- إشعار منبثق للتحديث الفوري للرصيد -->
+  <div id="toast-banner" style="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#16a34a;color:#fff;padding:12px 20px;border-radius:10px;font-weight:bold;box-shadow:0 8px 24px rgba(0,0,0,0.4);z-index:9999;display:none;text-align:center;"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
