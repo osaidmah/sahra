@@ -1,0 +1,892 @@
+[
+  {
+    "section": "الأردن",
+    "categories": [
+      {
+        "id": "jo_cities",
+        "title": "مدن ومعالم الأردن",
+        "type": "image"
+      },
+      {
+        "id": "jo_clubs",
+        "title": "الأندية الأردنية (الفيصلي والوحدات)",
+        "type": "text"
+      },
+      {
+        "id": "jo_nt",
+        "title": "المنتخب الأردني (النشامى)",
+        "type": "text"
+      },
+      {
+        "id": "jo_dialect",
+        "title": "اللهجة والأمثال الأردنية",
+        "type": "text"
+      },
+      {
+        "id": "jo_drama",
+        "title": "المسلسلات والبرامج الأردنية",
+        "type": "text"
+      },
+      {
+        "id": "jo_history",
+        "title": "تاريخ الأردن والهاشميين",
+        "type": "text"
+      },
+      {
+        "id": "jo_food",
+        "title": "الأكلات والحلويات الأردنية",
+        "type": "image"
+      },
+      {
+        "id": "jo_univ",
+        "title": "الجامعات والمعالم التعليمية الأردنية",
+        "type": "text"
+      },
+      {
+        "id": "jo_figures",
+        "title": "شخصيات أردنية بارزة",
+        "type": "text"
+      },
+      {
+        "id": "jo_order",
+        "title": "ترتيب أردني (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "فلسطين",
+    "categories": [
+      {
+        "id": "ps_cities",
+        "title": "مدن وقرى فلسطين",
+        "type": "image"
+      },
+      {
+        "id": "ps_aqsa",
+        "title": "المسجد الأقصى والقدس",
+        "type": "image"
+      },
+      {
+        "id": "ps_resistance",
+        "title": "المقاومة وقادتها وطوفان الأقصى",
+        "type": "text"
+      },
+      {
+        "id": "ps_literature",
+        "title": "الأدب والشعر الفلسطيني والتغريبة",
+        "type": "text"
+      },
+      {
+        "id": "ps_heritage",
+        "title": "التراث والأكلات الفلسطينية",
+        "type": "text"
+      },
+      {
+        "id": "ps_figures",
+        "title": "شخصيات فلسطينية مؤثرة",
+        "type": "text"
+      },
+      {
+        "id": "ps_order",
+        "title": "ترتيب فلسطيني (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "سوريا ولبنان",
+    "categories": [
+      {
+        "id": "sy_cities",
+        "title": "مدن ومعالم سوريا",
+        "type": "image"
+      },
+      {
+        "id": "sy_drama",
+        "title": "الدراما السورية (باب الحارة ومرايا)",
+        "type": "text"
+      },
+      {
+        "id": "sy_history",
+        "title": "تاريخ سوريا وثقافتها",
+        "type": "text"
+      },
+      {
+        "id": "lb_cities",
+        "title": "مدن ومعالم لبنان",
+        "type": "image"
+      },
+      {
+        "id": "lb_art",
+        "title": "المسرح والموسيقى اللبنانية (فيروز والرحابنة)",
+        "type": "text"
+      },
+      {
+        "id": "lb_history",
+        "title": "تاريخ لبنان ومعالمه",
+        "type": "text"
+      },
+      {
+        "id": "sham_order",
+        "title": "ترتيب شامي (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "مصر",
+    "categories": [
+      {
+        "id": "eg_cities",
+        "title": "مدن ومعالم مصر",
+        "type": "image"
+      },
+      {
+        "id": "eg_cinema",
+        "title": "السينما والمسرح المصري الكلاسيكي",
+        "type": "text"
+      },
+      {
+        "id": "eg_comedy",
+        "title": "كوميديا السينما المصرية الحديثة",
+        "type": "text"
+      },
+      {
+        "id": "eg_clubs",
+        "title": "الأهلي والزمالك والكرة المصرية",
+        "type": "text"
+      },
+      {
+        "id": "eg_nt",
+        "title": "منتخب مصر وأساطيره",
+        "type": "text"
+      },
+      {
+        "id": "eg_history",
+        "title": "الحضارة الفرعونية وتاريخ مصر",
+        "type": "image"
+      },
+      {
+        "id": "eg_order",
+        "title": "ترتيب مصري (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "العالم العربي",
+    "categories": [
+      {
+        "id": "ar_capitals",
+        "title": "عواصم وعملات الدول العربية",
+        "type": "text"
+      },
+      {
+        "id": "ar_flags",
+        "title": "أعلام الدول العربية",
+        "type": "image"
+      },
+      {
+        "id": "ar_gulf",
+        "title": "دول الخليج العربي ومعالمها",
+        "type": "image"
+      },
+      {
+        "id": "ar_maghreb",
+        "title": "دول المغرب العربي وثقافتها",
+        "type": "text"
+      },
+      {
+        "id": "ar_iraq_yemen",
+        "title": "العراق واليمن وحضارتهما",
+        "type": "text"
+      },
+      {
+        "id": "ar_food",
+        "title": "أكلات شعبية عربية",
+        "type": "image"
+      },
+      {
+        "id": "ar_proverbs",
+        "title": "أمثال وحكم عربية",
+        "type": "text"
+      },
+      {
+        "id": "ar_order",
+        "title": "ترتيب عربي شامل (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "الشعر والأدب والنحو",
+    "categories": [
+      {
+        "id": "lit_jahili",
+        "title": "الشعر الجاهلي والمعلقات",
+        "type": "text"
+      },
+      {
+        "id": "lit_umayyad_abbasid",
+        "title": "الشعر الأموي والعباسي (المتنبي)",
+        "type": "text"
+      },
+      {
+        "id": "lit_modern",
+        "title": "الشعر الحديث (نزار ودرويش وشوقي)",
+        "type": "text"
+      },
+      {
+        "id": "lit_nahw",
+        "title": "قواعد النحو والإعراب",
+        "type": "text"
+      },
+      {
+        "id": "lit_balagha",
+        "title": "البلاغة والمعاني والأضداد",
+        "type": "text"
+      },
+      {
+        "id": "lit_novels",
+        "title": "روايات وكتب عربية وعالمية",
+        "type": "text"
+      },
+      {
+        "id": "lit_order",
+        "title": "ترتيب أدبي وتاريخي (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "الدين الإسلامي",
+    "categories": [
+      {
+        "id": "isl_quran",
+        "title": "القرآن الكريم وعلومه",
+        "type": "text"
+      },
+      {
+        "id": "isl_prophets",
+        "title": "قصص الأنبياء والمرسلين",
+        "type": "text"
+      },
+      {
+        "id": "isl_seerah",
+        "title": "السيرة النبوية والغزوات",
+        "type": "text"
+      },
+      {
+        "id": "isl_sahaba",
+        "title": "الصحابة والتابعون",
+        "type": "text"
+      },
+      {
+        "id": "isl_fiqh",
+        "title": "فقه العبادات والمعلومات الدينية",
+        "type": "text"
+      },
+      {
+        "id": "isl_caliphs",
+        "title": "الخلافة الإسلامية والفتوحات",
+        "type": "text"
+      },
+      {
+        "id": "isl_women",
+        "title": "نساء خالدات في الإسلام",
+        "type": "text"
+      },
+      {
+        "id": "isl_order",
+        "title": "ترتيب إسلامي (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "كرة القدم والرياضة",
+    "categories": [
+      {
+        "id": "fb_top5",
+        "title": "الدوريات الأوروبية الـ 5 الكبرى",
+        "type": "text"
+      },
+      {
+        "id": "fb_realmadrid",
+        "title": "نادي ريال مدريد",
+        "type": "text"
+      },
+      {
+        "id": "fb_barcelona",
+        "title": "نادي برشلونة",
+        "type": "text"
+      },
+      {
+        "id": "fb_ucl",
+        "title": "دوري أبطال أوروبا",
+        "type": "text"
+      },
+      {
+        "id": "fb_wc_history",
+        "title": "تاريخ كأس العالم",
+        "type": "text"
+      },
+      {
+        "id": "fb_wc2022",
+        "title": "كأس العالم 2022 في قطر",
+        "type": "text"
+      },
+      {
+        "id": "fb_euro_copa",
+        "title": "اليورو وكوبا أمريكا",
+        "type": "text"
+      },
+      {
+        "id": "fb_goal_bw",
+        "title": "من صاحب الهدف؟ (أبيض وأسود)",
+        "type": "bw_image"
+      },
+      {
+        "id": "fb_logos",
+        "title": "شعارات الأندية والمنتخبات",
+        "type": "image"
+      },
+      {
+        "id": "fb_stadiums",
+        "title": "ملاعب كرة القدم العالمية",
+        "type": "image"
+      },
+      {
+        "id": "fb_lineups",
+        "title": "تشكيلات كروية تاريخية",
+        "type": "text"
+      },
+      {
+        "id": "fb_transfers",
+        "title": "انتقالات وأرقام قياسية كروية",
+        "type": "text"
+      },
+      {
+        "id": "fb_managers",
+        "title": "مدربون وتكتيكات كرة القدم",
+        "type": "text"
+      },
+      {
+        "id": "fb_order",
+        "title": "ترتيب كروي (تحدي البطاقات)",
+        "type": "order"
+      },
+      {
+        "id": "sp_misc",
+        "title": "رياضات متنوعة (NBA، تنس، UFC، فورمولا 1)",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "section": "الأنمي",
+    "categories": [
+      {
+        "id": "an_onepiece",
+        "title": "ون بيس (One Piece)",
+        "type": "text"
+      },
+      {
+        "id": "an_aot",
+        "title": "هجوم العمالقة (Attack on Titan)",
+        "type": "text"
+      },
+      {
+        "id": "an_sololeveling",
+        "title": "سولو ليفلينج (Solo Leveling)",
+        "type": "text"
+      },
+      {
+        "id": "an_naruto",
+        "title": "ناروتو شيبودن (Naruto)",
+        "type": "text"
+      },
+      {
+        "id": "an_dragonball",
+        "title": "دراغون بول (Dragon Ball)",
+        "type": "text"
+      },
+      {
+        "id": "an_hxh",
+        "title": "هنتر x هنتر (القناص)",
+        "type": "text"
+      },
+      {
+        "id": "an_deathnote",
+        "title": "مذكرة الموت (Death Note)",
+        "type": "text"
+      },
+      {
+        "id": "an_demonslayer",
+        "title": "قاتل الشياطين (Demon Slayer)",
+        "type": "text"
+      },
+      {
+        "id": "an_jjk",
+        "title": "جوجوتسو كايسن (Jujutsu Kaisen)",
+        "type": "text"
+      },
+      {
+        "id": "an_bleach",
+        "title": "بليتش (Bleach)",
+        "type": "text"
+      },
+      {
+        "id": "an_misc",
+        "title": "أنميات متنوعة (ون بنش مان وبلاك كلوفر)",
+        "type": "text"
+      },
+      {
+        "id": "an_order",
+        "title": "ترتيب الأنمي (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "الألعاب الإلكترونية (Gaming)",
+    "categories": [
+      {
+        "id": "gm_gta",
+        "title": "سلسلة جراند (GTA)",
+        "type": "text"
+      },
+      {
+        "id": "gm_fifa",
+        "title": "سلسلة فيفا (FIFA / EA FC)",
+        "type": "text"
+      },
+      {
+        "id": "gm_pubg",
+        "title": "ببجي موبايل (PUBG Mobile)",
+        "type": "text"
+      },
+      {
+        "id": "gm_freefire",
+        "title": "فري فاير (Free Fire)",
+        "type": "text"
+      },
+      {
+        "id": "gm_fortnite",
+        "title": "فورتنايت (Fortnite)",
+        "type": "text"
+      },
+      {
+        "id": "gm_minecraft",
+        "title": "ماين كرافت (Minecraft)",
+        "type": "text"
+      },
+      {
+        "id": "gm_cod",
+        "title": "كول أوف ديوتي (Call of Duty)",
+        "type": "text"
+      },
+      {
+        "id": "gm_godofwar",
+        "title": "إله الحرب (God of War)",
+        "type": "text"
+      },
+      {
+        "id": "gm_rdr2",
+        "title": "ريد ديد ريدمبشن (Red Dead Redemption)",
+        "type": "text"
+      },
+      {
+        "id": "gm_misc",
+        "title": "ألعاب وشركات الألعاب العالمية",
+        "type": "text"
+      },
+      {
+        "id": "gm_order",
+        "title": "ترتيب الألعاب (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "المسلسلات والأفلام الأجنبية",
+    "categories": [
+      {
+        "id": "mv_got",
+        "title": "مسلسل صراع العروش (Game of Thrones)",
+        "type": "text"
+      },
+      {
+        "id": "mv_bb",
+        "title": "مسلسل بريكنج باد (Breaking Bad)",
+        "type": "text"
+      },
+      {
+        "id": "mv_lacasa",
+        "title": "مسلسل لا كاسا دي بابيل",
+        "type": "text"
+      },
+      {
+        "id": "mv_stranger",
+        "title": "مسلسل أشياء غريبة (Stranger Things)",
+        "type": "text"
+      },
+      {
+        "id": "mv_friends",
+        "title": "مسلسل فريندز (Friends)",
+        "type": "text"
+      },
+      {
+        "id": "mv_peaky_vikings",
+        "title": "بيكي بلايندرز وفايكنج وبريزون بريك",
+        "type": "text"
+      },
+      {
+        "id": "mv_marvel",
+        "title": "عالم مارفل السينمائي (Marvel)",
+        "type": "text"
+      },
+      {
+        "id": "mv_dc",
+        "title": "عالم دي سي (DC)",
+        "type": "text"
+      },
+      {
+        "id": "mv_hollywood",
+        "title": "أفلام هوليوود الشهيرة",
+        "type": "text"
+      },
+      {
+        "id": "mv_oscar",
+        "title": "جوائز الأوسكار والمخرجون",
+        "type": "text"
+      },
+      {
+        "id": "mv_order",
+        "title": "ترتيب الأفلام والمسلسلات (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "الأطفال والكرتون وسبيستون",
+    "categories": [
+      {
+        "id": "kd_cn",
+        "title": "كرتون نتورك بالعربية (CN)",
+        "type": "text"
+      },
+      {
+        "id": "kd_mbc3",
+        "title": "قناة إم بي سي 3 (MBC3)",
+        "type": "text"
+      },
+      {
+        "id": "kd_baraem",
+        "title": "قناة براعم",
+        "type": "text"
+      },
+      {
+        "id": "kd_spacetoon",
+        "title": "سبيستون والكواكب والشارات",
+        "type": "text"
+      },
+      {
+        "id": "kd_disney",
+        "title": "عالم ديزني وبيكسار",
+        "type": "text"
+      },
+      {
+        "id": "kd_gumball",
+        "title": "عالم غامبول المدهش",
+        "type": "text"
+      },
+      {
+        "id": "kd_dora",
+        "title": "مغامرات دورا",
+        "type": "text"
+      },
+      {
+        "id": "kd_frozen",
+        "title": "ملكة الثلج (Frozen)",
+        "type": "text"
+      },
+      {
+        "id": "kd_lionking",
+        "title": "الأسد الملك",
+        "type": "text"
+      },
+      {
+        "id": "kd_almokhlis",
+        "title": "المخلص صديق الحيوان",
+        "type": "text"
+      },
+      {
+        "id": "kd_majid",
+        "title": "كابتن ماجد",
+        "type": "text"
+      },
+      {
+        "id": "kd_rabeh",
+        "title": "كابتن رابح",
+        "type": "text"
+      },
+      {
+        "id": "kd_flona",
+        "title": "فلونة",
+        "type": "text"
+      },
+      {
+        "id": "kd_sally",
+        "title": "سالي",
+        "type": "text"
+      },
+      {
+        "id": "kd_kungfu",
+        "title": "كونغ فو باندا",
+        "type": "text"
+      },
+      {
+        "id": "kd_order",
+        "title": "ترتيب الكرتون وسبيستون (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "الستريمرز واليوتيوبرز",
+    "categories": [
+      {
+        "id": "st_absi",
+        "title": "عبسي (Absi)",
+        "type": "text"
+      },
+      {
+        "id": "st_maherco",
+        "title": "ماهركو (Maherco)",
+        "type": "text"
+      },
+      {
+        "id": "st_joehattab",
+        "title": "جو حطاب (Joe HaTTab)",
+        "type": "text"
+      },
+      {
+        "id": "st_khatib",
+        "title": "أحمد الخطيب",
+        "type": "text"
+      },
+      {
+        "id": "st_arab",
+        "title": "ستريمرز ويوتيوبرز العرب",
+        "type": "text"
+      },
+      {
+        "id": "st_order",
+        "title": "ترتيب اليوتيوبرز والستريمرز (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "المعرفة العامة والعلوم والتاريخ",
+    "categories": [
+      {
+        "id": "gn_history",
+        "title": "تاريخ عام وحضارات العالم",
+        "type": "text"
+      },
+      {
+        "id": "gn_geography",
+        "title": "جغرافيا عامة وتضاريس ومناخ",
+        "type": "text"
+      },
+      {
+        "id": "gn_landmarks",
+        "title": "معالم وعجائب الدنيا",
+        "type": "image"
+      },
+      {
+        "id": "gn_cars",
+        "title": "السيارات والشركات العالمية",
+        "type": "image"
+      },
+      {
+        "id": "gn_science",
+        "title": "العلوم والاختراعات",
+        "type": "text"
+      },
+      {
+        "id": "gn_space",
+        "title": "الفضاء والفلك",
+        "type": "text"
+      },
+      {
+        "id": "gn_health",
+        "title": "جسم الإنسان والصحة",
+        "type": "text"
+      },
+      {
+        "id": "gn_money",
+        "title": "المال والأعمال وأثرياء العالم",
+        "type": "text"
+      },
+      {
+        "id": "gn_riddles",
+        "title": "فوازير وألغاز ذكاء",
+        "type": "text"
+      },
+      {
+        "id": "gn_emoji",
+        "title": "تحدي الإيموجي (خمن من الرموز)",
+        "type": "text"
+      },
+      {
+        "id": "gn_order",
+        "title": "ترتيب معرفي شامل (تحدي البطاقات)",
+        "type": "order"
+      }
+    ]
+  },
+  {
+    "section": "ألعاب التفاعل (ولا كلمة QR وحروف وخمن)",
+    "categories": [
+      {
+        "id": "qr_arab_art",
+        "title": "ولا كلمة: فن عربي (QR)",
+        "type": "qr"
+      },
+      {
+        "id": "qr_foreign_art",
+        "title": "ولا كلمة: فن أجنبي (QR)",
+        "type": "qr"
+      },
+      {
+        "id": "qr_anime",
+        "title": "ولا كلمة: أنمي (QR)",
+        "type": "qr"
+      },
+      {
+        "id": "qr_kids",
+        "title": "ولا كلمة: أطفال وكرتون (QR)",
+        "type": "qr"
+      },
+      {
+        "id": "qr_general",
+        "title": "ولا كلمة: مهن وأفعال ومواقف (QR)",
+        "type": "qr"
+      },
+      {
+        "id": "hr_religion",
+        "title": "حروف دينية",
+        "type": "horoof"
+      },
+      {
+        "id": "hr_football",
+        "title": "حروف كروية",
+        "type": "horoof"
+      },
+      {
+        "id": "hr_anime",
+        "title": "حروف أنمي",
+        "type": "horoof"
+      },
+      {
+        "id": "hr_cartoon",
+        "title": "حروف كرتون",
+        "type": "horoof"
+      },
+      {
+        "id": "hr_general",
+        "title": "حروف ثقافية عامة",
+        "type": "horoof"
+      },
+      {
+        "id": "guess_who",
+        "title": "خمن من أنا؟ (4 تلميحات)",
+        "type": "guess"
+      },
+      {
+        "id": "guess_country",
+        "title": "خمن الدولة (وين أنا؟)",
+        "type": "guess"
+      }
+    ]
+  },
+  {
+    "section": "الفن والدراما التركية",
+    "categories": [
+      {
+        "id": "tr_ertugrul",
+        "title": "قيامة أرطغرل (Diriliş: Ertuğrul)",
+        "type": "text"
+      },
+      {
+        "id": "tr_hudutsuz",
+        "title": "حب بلا حدود (Hudutsuz Sevda)",
+        "type": "text"
+      },
+      {
+        "id": "tr_kardeslerim",
+        "title": "إخوتي (Kardeşlerim)",
+        "type": "text"
+      },
+      {
+        "id": "tr_cukur",
+        "title": "الحفرة (Çukur)",
+        "type": "text"
+      },
+      {
+        "id": "tr_esref",
+        "title": "أشرف تك / حلم أشرف (Eşref Rüya)",
+        "type": "text"
+      },
+      {
+        "id": "tr_yeralti",
+        "title": "تحت الأرض (Yeraltı)",
+        "type": "text"
+      },
+      {
+        "id": "tr_karadeniz",
+        "title": "اشرح أيها البحر الأسود",
+        "type": "text"
+      },
+      {
+        "id": "tr_ihlamurlar",
+        "title": "سنوات الضياع (Ihlamurlar Altında)",
+        "type": "text"
+      },
+      {
+        "id": "tr_kurtlar",
+        "title": "وادي الذئاب (Kurtlar Vadisi)",
+        "type": "text"
+      },
+      {
+        "id": "tr_askimemnu",
+        "title": "العشق الممنوع (Aşk-ı Memnu)",
+        "type": "text"
+      },
+      {
+        "id": "tr_soz",
+        "title": "العهد (Söz)",
+        "type": "text"
+      },
+      {
+        "id": "tr_misc",
+        "title": "دراما تركية متنوعة (عثمان، الطائر الرفراف، حريم السلطان)",
+        "type": "text"
+      },
+      {
+        "id": "tr_order",
+        "title": "ترتيب الفن التركي (تحدي البطاقات)",
+        "type": "order"
+      },
+      {
+        "id": "qr_turkish",
+        "title": "ولا كلمة: فن تركي (QR)",
+        "type": "qr"
+      }
+    ]
+  }
+]
