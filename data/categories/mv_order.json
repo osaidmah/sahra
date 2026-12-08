@@ -1,0 +1,89 @@
+{
+  "id": "mv_order",
+  "title": "ترتيب الأفلام والمسلسلات (تحدي البطاقات)",
+  "questions": [
+    {
+      "type": "order",
+      "pts": 200,
+      "q": "رتب الأفلام العالمية التالية حسب تاريخ صدورها في دور السينما تنازلياً من الأحدث إلى الأقدم:",
+      "items": [
+        "Avatar: The Way of Water",
+        "Avengers: Endgame",
+        "Avatar",
+        "Titanic"
+      ],
+      "a": "Avatar: The Way of Water <- Avengers: Endgame <- Avatar <- Titanic",
+      "exp": "صدر فيلم تايتانيك عام 1997، ثم أفاتار الأول عام 2009، ثم إنجيمز عام 2019، وأخيراً جزء أفاتار الثاني عام 2022.",
+      "id": "mv_order_1"
+    },
+    {
+      "type": "order",
+      "pts": 200,
+      "q": "رتب أجزاء فيلم الحركة والسجون الشهير (الهروب الكبير - Escape Plan) حسب صدورها تصاعدياً:",
+      "items": [
+        "Escape Plan 3",
+        "Escape Plan 2: Hades",
+        "Escape Plan"
+      ],
+      "a": "Escape Plan -> Escape Plan 2: Hades -> Escape Plan 3",
+      "exp": "صدر الجزء الأول في 2013، تبعه الجزء الثاني في 2018، ثم الجزء الثالث والأخير في 2019.",
+      "id": "mv_order_2"
+    },
+    {
+      "type": "order",
+      "pts": 400,
+      "q": "رتب مسلسلات الخيال العلمي والفانتازيا التالية حسب تاريخ عرض أول حلقة لها تصاعدياً من الأقدم إلى الأحدث:",
+      "items": [
+        "Stranger Things",
+        "Game of Thrones",
+        "Breaking Bad",
+        "Dark"
+      ],
+      "a": "Breaking Bad -> Game of Thrones -> Stranger Things -> Dark",
+      "exp": "بدأ بريكينغ باد في 2008، صراع العروش في 2011، سترينجر ثينغز في 2016، ومسلسل دارك الألماني في 2017.",
+      "id": "mv_order_3"
+    },
+    {
+      "type": "order",
+      "pts": 400,
+      "q": "رتب أفلام ثلاثية الخيال العلمي الشهيرة (The Matrix) حسب تسلسل عرضها الزمني في السينما:",
+      "items": [
+        "The Matrix Resurrections",
+        "The Matrix Reloaded",
+        "The Matrix",
+        "The Matrix Revolutions"
+      ],
+      "a": "The Matrix -> The Matrix Reloaded -> The Matrix Revolutions -> The Matrix Resurrections",
+      "exp": "بدأت السلسلة بالفيلم الأول 1999، ثم الجزء الثاني والثالث في 2003، وعادت بـ Resurrections في 2021.",
+      "id": "mv_order_4"
+    },
+    {
+      "type": "order",
+      "pts": 600,
+      "q": "رتب أفلام المخرج كريستوفر نولان التالية حسب سنة عرضها تنازلياً من الأحدث إلى الأقدم:",
+      "items": [
+        "Interstellar",
+        "Tenet",
+        "Oppenheimer",
+        "Dunkirk"
+      ],
+      "a": "Oppenheimer <- Tenet <- Dunkirk <- Interstellar",
+      "exp": "صدر أوبنهايمر في 2023، تينيت في 2020، دونكيرك في 2017، وبينستيلار في 2014.",
+      "id": "mv_order_5"
+    },
+    {
+      "type": "order",
+      "pts": 600,
+      "q": "رتب أفلام عالم ماربي السينمائي (MCU) التي تتناول شخصية (ثور) حسب ترتيب صدورها المستقل تصاعدياً:",
+      "items": [
+        "Thor: Love and Thunder",
+        "Thor: Ragnarok",
+        "Thor",
+        "Thor: The Dark World"
+      ],
+      "a": "Thor -> Thor: The Dark World -> Thor: Ragnarok -> Thor: Love and Thunder",
+      "exp": "بدأت أفلام ثور المستقلة عام 2011، ثم الجزء الثاني في 2013، راغناروك في 2017، وأخيراً لوف آند ثاندر في 2022.",
+      "id": "mv_order_6"
+    }
+  ]
+}

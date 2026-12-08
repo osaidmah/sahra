@@ -1,0 +1,60 @@
+{
+  "id": "qr_foreign_art",
+  "title": "ولا كلمة: فن أجنبي (QR)",
+  "questions": [
+    {
+      "type": "qr",
+      "pts": 200,
+      "word": "The Godfather",
+      "cat": "ولا كلمة: فن أجنبي (QR)",
+      "a": "The Godfather",
+      "exp": "عرض لأشهر جملة في تاريخ السينما عندما يرفض دون كورليوني عرضاً لا يمكن رفضه.",
+      "id": "qr_foreign_art_1"
+    },
+    {
+      "type": "qr",
+      "pts": 200,
+      "word": "Titanic",
+      "cat": "ولا كلمة: فن أجنبي (QR)",
+      "a": "Titanic",
+      "exp": "محاكاة للمشهد الأيقوني لجاك وهو يحتضن روز على مقدمة السفينة الغارقة.",
+      "id": "qr_foreign_art_2"
+    },
+    {
+      "type": "qr",
+      "pts": 400,
+      "word": "Breaking Bad",
+      "cat": "ولا كلمة: فن أجنبي (QR)",
+      "a": "Breaking Bad",
+      "exp": "تجزيء لكيفية تحول والتر وايت من مدرس كيمياء مسالم إلى تاجر مخدرات مرعب.",
+      "id": "qr_foreign_art_3"
+    },
+    {
+      "type": "qr",
+      "pts": 400,
+      "word": "Jurassic Park",
+      "cat": "ولا كلمة: فن أجنبي (QR)",
+      "a": "Jurassic Park",
+      "exp": "تجسيد لرعب الشخصيات عندما تهتز مياه كوب الكافيه مع اقتراب T-Rex المرعب.",
+      "id": "qr_foreign_art_4"
+    },
+    {
+      "type": "qr",
+      "pts": 600,
+      "word": "Pulp Fiction",
+      "cat": "ولا كلمة: فن أجنبي (QR)",
+      "a": "Pulp Fiction",
+      "exp": "استعراض لرقصة جون تراخولتا وأوما ثورمان الشهيرة في مطعم جاك ربابيت.",
+      "id": "qr_foreign_art_5"
+    },
+    {
+      "type": "qr",
+      "pts": 600,
+      "word": "The Lord of the Rings",
+      "cat": "ولا كلمة: فن أجنبي (QR)",
+      "a": "The Lord of the Rings",
+      "exp": "تمثيل لمشهد صرخة غاندالف الشهيرة عندما تواجه زمرة البالور في مناجم موريا.",
+      "id": "qr_foreign_art_6"
+    }
+  ]
+}
